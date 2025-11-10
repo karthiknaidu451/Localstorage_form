@@ -1,0 +1,65 @@
+ body {
+            background-color: rgb(239, 159, 159);
+            box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        #Localstorage_form {
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            width: 450px;
+            height: 420px;
+            padding: 40px;
+            padding-top: 10px;
+            gap: 10px;
+            box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+            border-radius: 10px;
+
+        }
+
+        h1 {
+            text-align: center;
+            color: red;
+        }
+
+        input {
+            padding: 15px 40px;
+            border-color: rgb(222, 208, 208);
+            ;
+            border-radius: 10px;
+            box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+        }
+
+        button {
+            padding: 15px 0px;
+            margin-top: 10px;
+            border: none;
+            border-radius: 10px;
+        }
+
+        #button1 {
+            background-color: blue;
+            color: white;
+            font-weight: bold;
+            font-size: 15px;
+            margin-top: 20px;
+        }
+
+        #button2 {
+            background-color: red;
+            color: white;
+            font-weight: bold;
+            font-size: 15px;
+        }
+
+        #greeting {
+            text-align: center;
+            font-weight: bold;
+        }
